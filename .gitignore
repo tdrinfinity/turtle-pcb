@@ -1,0 +1,17 @@
+# KiCAD temporary files
+*.tmp
+*-save.pro
+*-save.kicad_pcb
+*.net
+*.dsn
+*.ses
+*-bak
+*-backup
+
+# KiCAD local settings (user-specific)
+*.kicad_prl
+fp-info-cache
+
+# OS files
+.DS_Store
+Thumbs.db
